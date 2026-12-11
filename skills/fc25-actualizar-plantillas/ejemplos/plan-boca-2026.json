@@ -1,0 +1,61 @@
+{
+  "nombreEnJuego": "Boca 2026",
+  "semilla": 2026,
+  "equipos": [
+    {
+      "teamId": 1877,
+      "nombre": "Boca Juniors",
+      "salidas": [
+        { "playerId": 238331, "a": 111711, "nota": "Lucas Blondel → Huracán (préstamo)" },
+        { "playerId": 201862, "a": "libre", "nota": "Marcos Rojo → libre" },
+        { "playerId": 259789, "a": "libre", "nota": "Kevin Zenón → libre (Atlas no está en FC 25)" },
+        { "playerId": 179813, "a": "libre", "nota": "Edinson Cavani → libre" },
+        { "playerId": 191740, "a": "libre", "nota": "Ander Herrera → libre" },
+        { "playerId": 204539, "a": 111010, "nota": "Luis Advíncula → Alianza Lima" },
+        { "playerId": 260601, "a": 111811, "nota": "Exequiel Zeballos → Monza" },
+        { "playerId": 247368, "a": 101085, "nota": "Juan Barinaga → Racing (préstamo)" },
+        { "playerId": 271512, "a": 101083, "nota": "Brian Aguirre → Estudiantes (préstamo)" },
+        { "playerId": 240976, "a": 698, "nota": "Marcelo Saracchi → Houston Dynamo" },
+        { "playerId": 214040, "a": "libre", "nota": "Frank Fabra → libre (Ind. Medellín no está)" },
+        { "playerId": 261171, "a": 65, "nota": "Ignacio Miramón → Lille" },
+        { "playerId": 215202, "a": 101084, "nota": "Lucas Janson → Gimnasia (préstamo)" },
+        { "playerId": 74777, "a": 112689, "nota": "Mateo Mendía → Platense (préstamo)" },
+        { "playerId": 74776, "a": 112689, "nota": "Santiago Dalmasso → Platense (préstamo)" },
+        { "playerId": 262083, "a": "libre", "nota": "Agustín Martegani → libre" },
+        { "playerId": 215228, "a": "libre", "nota": "Cristian Lema → libre" },
+        { "playerId": 74779, "a": "libre", "nota": "Iker Zufiaurre → libre" },
+        { "playerId": 173373, "a": "libre", "nota": "Sergio Romero → libre" }
+      ],
+      "llegadas": [
+        { "playerId": 266844, "desde": 111019, "nota": "Leandro Lozano ← Argentinos Jrs." },
+        { "playerId": 232244, "desde": 101083, "nota": "Santiago Ascacíbar ← Estudiantes" },
+        { "playerId": 233959, "desde": 111020, "nota": "Sebastián Villa ← Ind. Rivadavia" }
+      ],
+      "nuevos": [
+        { "clave": "montero", "firstName": "Álvaro", "lastName": "Montero", "nationality": 56, "position": "GK", "baseRating": 76, "potential": 76, "birthDate": "1995-03-29", "height": 196, "weight": 90, "preferredFoot": "right" },
+        { "clave": "bareiro", "firstName": "Adam", "lastName": "Bareiro", "nationality": 58, "position": "ST", "baseRating": 75, "potential": 75, "birthDate": "1996-07-26", "height": 189, "weight": 84, "preferredFoot": "right" },
+        { "clave": "romero", "firstName": "Ángel", "lastName": "Romero", "nationality": 58, "position": "RW", "baseRating": 70, "potential": 77, "birthDate": "1992-07-04", "height": 174, "weight": 70, "preferredFoot": "right" },
+        { "clave": "valencia", "firstName": "Enner", "lastName": "Valencia", "nationality": 57, "position": "ST", "baseRating": 73, "potential": 78, "birthDate": "1989-11-04", "height": 177, "weight": 74, "preferredFoot": "right" },
+        { "clave": "aranda", "firstName": "Tomás", "lastName": "Aranda", "nationality": 52, "position": "CAM", "baseRating": 72, "potential": 83, "birthDate": "2007-05-09", "height": 174, "weight": 68, "preferredFoot": "left" },
+        { "clave": "flores", "firstName": "Leonel", "lastName": "Flores", "nationality": 52, "position": "RW", "baseRating": 68, "potential": 81, "birthDate": "2007-02-06", "height": 178, "weight": 72, "preferredFoot": "right" },
+        { "clave": "bacidalupe", "firstName": "Rodrigo", "lastName": "Bacidalupe", "nationality": 52, "position": "ST", "baseRating": 63, "potential": 77, "birthDate": "2007-07-22", "height": 182, "weight": 75, "preferredFoot": "right" },
+        { "clave": "herrera", "firstName": "Facundo", "lastName": "Herrera", "nationality": 52, "position": "CB", "baseRating": 67, "potential": 78, "birthDate": "2006-07-11", "height": 184, "weight": 78, "preferredFoot": "right" },
+        { "clave": "satas", "firstName": "Matías", "lastName": "Satas", "nationality": 52, "position": "LB", "baseRating": 55, "potential": 76, "birthDate": "2008-02-28", "height": 186, "weight": 78, "preferredFoot": "right" }
+      ],
+      "medias": {
+        "201095": [74, 82], "268619": [70, 78], "178566": [68, 75],
+        "257185": [77, 78], "272723": [76, 80], "266844": [76, 77], "261097": [73, 77], "274947": [72, 79], "219841": [72, 76], "73683": [67, 82],
+        "207439": [81, 81], "232244": [77, 78], "72006": [75, 83], "219576": [74, 79], "258746": [73, 76], "242971": [73, 76],
+        "252238": [73, 80], "241607": [72, 75], "243684": [69, 74], "76821": [66, 80],
+        "233959": [77, 78], "240663": [76, 77], "261161": [70, 73]
+      },
+      "dorsales": {
+        "montero": 1, "272723": 2, "257185": 3, "219841": 4, "207439": 5, "219576": 6, "242971": 7, "241607": 8,
+        "261161": 9, "aranda": 10, "romero": 11, "268619": 12, "valencia": 13, "243684": 15, "240663": 16,
+        "266844": 17, "72006": 18, "flores": 19, "252238": 20, "201095": 21, "233959": 22, "76821": 23,
+        "73683": 24, "232244": 25, "274947": 26, "258746": 27, "bareiro": 28, "178566": 30, "261097": 32,
+        "herrera": 42, "bacidalupe": 44, "satas": 46
+      }
+    }
+  ]
+}
