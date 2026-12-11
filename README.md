@@ -66,3 +66,13 @@ El detalle completo del flujo, los límites (capacidad de tablas, nombres) y los
 - Solo para uso offline y personal. FC 25 tiene anticheat en los modos online.
 - Los jugadores creados tienen cara genérica.
 - Este proyecto no está afiliado a EA SPORTS ni a FIFACM. Los datos de FC 27 son propiedad de sus dueños: no se incluyen en el repositorio.
+
+## Instalación en Claude Code
+
+Cloná el repositorio y agregalo como plugin, o copiá la carpeta `skills/fc25-actualizar-plantillas` a `~/.claude/skills/`.
+Después pedile a Claude, por ejemplo: *"actualizá la Liga Argentina de mi FC 25 con los datos de FC 27"*.
+
+## Licencia
+
+[MIT](LICENSE): cualquiera puede usar, copiar, modificar y compartir este código, también en sus propios proyectos,
+manteniendo el aviso de licencia.
